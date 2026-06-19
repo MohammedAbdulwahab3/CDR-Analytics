@@ -1,0 +1,36 @@
+# Python (ingest)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Go (api)
+api/bin/
+api/tmp/
+*.test
+
+# Node / Vite (web)
+node_modules/
+web/dist/
+web/.vite/
+
+# Local data / volumes
+data/
+*.local
+
+# Env / secrets
+.env
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Misc
+*.log
+.pytest_cache/
+
+# Go API compiled binary
+api/telecom-cdr-api
